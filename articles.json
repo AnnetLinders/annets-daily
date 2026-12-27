@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-26T06:51:43.651726+00:00",
+  "updated": "2026-12-27T06:44:11.835699+00:00",
   "articles": [
+    {
+      "id": "pubmed-43242977",
+      "section": "sirna",
+      "title": "Targeting of SIRT1 by 1,8-cineole promotes FOXO1 deacetylation to ameliorate diabetic cardiomyopathy through activating mitophagy.",
+      "summary": "Diabetic cardiomyopathy (DCM) has emerged as an pathological factor contributing to the development of heart failure; however, effective therapeutic strategies remain elusive. 1,8-Cineole, as a key natural bioactive component of the essential oil of Fructus Alpinia Zerumbet, could ameliorate cardiac function by activating mitophagy; however, the underlying molecular mechanisms remain poorly understood. This study aimed to identify the targets and elucidate the pharmacological mechanisms by which…",
+      "background": "Diabetic cardiomyopathy (DCM) has emerged as an pathological factor contributing to the development of heart failure; however, effective therapeutic strategies remain elusive. 1,8-Cineole, as a key natural bioactive component of the essential oil of Fructus Alpinia Zerumbet, could ameliorate cardiac function by activating mitophagy; however, the underlying molecular mechanisms remain poorly understood. This study aimed to identify the targets and elucidate the pharmacological mechanisms by which 1,8-cineole alleviates DCM via activating mitophagy. We employed an in vitro palmitic acid and high glucose (PA/HG)-induced cardiomyocyte hypertrophy model and an in vivo DCM mouse model established by high-fat/high-sugar diet (HFSD) feeding combined with low-dose streptozotocin (STZ, 30 mg/kg) injection. These models were used to investigate the cardioprotective effects of 1,8-cineole. Bioinformatics analysis, molecular docking, molecular dynamics simulation, surface plasmon resonance, drug affinity responsive target stability, cellular thermal shift assay, RNA interference, and site-directed mutagenesis were utilized to identify the key target and elucidate the underlying molecular regulatory mechanism. 1,8-Cineole alleviated glucolipid metabolic disorder-induced cardiomyocyte pathological changes in vivo and in vitro in a silent information regulator 1 (SIRT1)-dependent manner. Mechanistically, 1,8-cineole directly binds to SIRT1 and enhances its protein stability by suppressing Ser46 phosphorylation-driven K48-linked ubiquitination and subsequent proteasomal degradation. The resulting increase in nuclear SIRT1 levels enhanced FOXO1 K242 deacetylation, which in turn upregulated PINK1 expression to activate mitophagy. Our findings demonstrate the protective effects of 1,8-cineole against DCM by activating mitophagy, highlighting its potential as a therapeutic candidate and providing a basis for clinical translation.",
+      "source": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+      "date": "2026",
+      "language": "eng",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242977/",
+      "doi": "10.1016/j.phymed.2026.159083",
+      "summary_type": "abstract_excerpt"
+    },
+    {
+      "id": "pubmed-43242958",
+      "section": "sirna",
+      "title": "A single injection of Sting-silencing hydrogel blocks cuproptosis and restores copper homeostasis to treat intervertebral disc degeneration.",
+      "summary": "Intervertebral disc degeneration (IVDD) is a leading cause of low back pain, yet its complex and poorly understood pathogenesis has left patients with no effective disease-modifying therapies. Here, by analyzing human degenerated nucleus pulposus (NP) tissues and aged rat discs, we discovered that cuproptosis is activated in IVDD. Critically, we identified Sting as a critical sensitizer of cuproptosis in NP cells. To therapeutically exploit this finding, we engineered an injectable si-Sting-load…",
+      "background": "Intervertebral disc degeneration (IVDD) is a leading cause of low back pain, yet its complex and poorly understood pathogenesis has left patients with no effective disease-modifying therapies. Here, by analyzing human degenerated nucleus pulposus (NP) tissues and aged rat discs, we discovered that cuproptosis is activated in IVDD. Critically, we identified Sting as a critical sensitizer of cuproptosis in NP cells. To therapeutically exploit this finding, we engineered an injectable si-Sting-loaded hydrogel (si-Sting/PP@Gel) that integrates a functionalized polymeric nanocomplex for siRNA protection and NP-cell targeting, and a thiolated hyaluronic acid matrix for sustained local retention and copper chelation-allowing single-injection administration. In a rat needle-puncture IVDD model, a single intradiscal injection of si-Sting/PP@Gel robustly restored disc height and water content, preserved matrix proteins, and reduced copper accumulation, outperforming free si-Sting or a small-molecule Sting inhibitor. Mechanistically, we delineated a previously unrecognized Sting-Nrf2-Atp7a axis: Sting suppresses Nrf2, which transcriptionally controls the copper exporter Atp7a; Sting upregulation leads to Atp7a loss, mitochondrial copper overload, and cuproptosis. Our findings establish cuproptosis as a critical pathological event in IVDD and demonstrate that a rationally designed si-Sting hydrogel targeting this axis represents a promising therapeutic strategy for this currently untreatable disease.",
+      "source": "Biomaterials",
+      "date": "2026",
+      "language": "eng",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242958/",
+      "doi": "10.1016/j.biomaterials.2026.124857",
+      "summary_type": "abstract_excerpt"
+    },
+    {
+      "id": "pubmed-43242956",
+      "section": "sirna",
+      "title": "ROS-responsive brain-targeted nanoparticles mediate TLR2 silencing and attenuate neuroinflammation in herpes simplex encephalitis.",
+      "summary": "Acute herpes simplex encephalitis (HSE) causes severe neurological disability despite acyclovir (ACV) therapy, with excessive neuroinflammation contributing to central nervous system (CNS) injury. Bioinformatics-guided prioritization and experimental validation identified Toll-like receptor 2 (TLR2) as a candidate immunomodulatory target. We developed a reactive oxygen species (ROS)-responsive, brain-targeted nanoparticle system for delivery of small interfering RNA (siRNA) against TLR2. The car…",
+      "background": "Acute herpes simplex encephalitis (HSE) causes severe neurological disability despite acyclovir (ACV) therapy, with excessive neuroinflammation contributing to central nervous system (CNS) injury. Bioinformatics-guided prioritization and experimental validation identified Toll-like receptor 2 (TLR2) as a candidate immunomodulatory target. We developed a reactive oxygen species (ROS)-responsive, brain-targeted nanoparticle system for delivery of small interfering RNA (siRNA) against TLR2. The carrier combines thioketal-crosslinked low-molecular-weight polyethylenimine (denoted as PTP) with Angiopep-2 functionalization. The design supported ROS-responsive siRNA release, enhanced blood-brain barrier transport in vitro, and increased brain accumulation in vivo. TLR2 siRNA delivery suppressed TLR2/nuclear factor-κB (NF-κB) signaling and proinflammatory responses. When initiated on day 4 post-infection, Angiopep2-PTP/TLR2 siRNA combined with ACV reduced brain proinflammatory cytokine levels, alleviated body weight loss, and improved neurological outcomes in mouse HSE models. Under a high-dose viral challenge, combination therapy resulted in 50% survival, whereas ACV monotherapy failed to prevent mortality. Histopathological examination revealed no obvious treatment-related alterations in major peripheral organs. These findings support brain-targeted TLR2 silencing as an adjunctive immunomodulatory strategy for HSE in combination with ACV.",
+      "source": "Biomaterials",
+      "date": "2026",
+      "language": "eng",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242956/",
+      "doi": "10.1016/j.biomaterials.2026.124871",
+      "summary_type": "abstract_excerpt"
+    },
     {
       "id": "pubmed-43241887",
       "section": "sirna",
@@ -1000,32 +1039,6 @@
       "language": "eng",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43213958/",
       "doi": "10.3389/fcell.2026.1930975",
-      "summary_type": "abstract_excerpt"
-    },
-    {
-      "id": "pubmed-43213256",
-      "section": "sirna",
-      "title": "Neuronal PGM2L1 Modulates Seizure Susceptibility in Temporal Lobe Epilepsy.",
-      "summary": "Temporal lobe epilepsy with hippocampal sclerosis (TLE-HS) is characterized by recurrent seizures and progressive neuronal injury. Biallelic phosphoglucomutase 2-like 1 (PGM2L1) variants cause a neurodevelopmental disorder that includes seizures. Whether neuronal PGM2L1 is altered in acquired epilepsy remains unknown. We examined PGM2L1 expression in resected human hippocampal tissue, kainic acid (KA) and pilocarpine mouse models, HT22 cells, and primary hippocampal neurons. In the mouse models,…",
-      "background": "Temporal lobe epilepsy with hippocampal sclerosis (TLE-HS) is characterized by recurrent seizures and progressive neuronal injury. Biallelic phosphoglucomutase 2-like 1 (PGM2L1) variants cause a neurodevelopmental disorder that includes seizures. Whether neuronal PGM2L1 is altered in acquired epilepsy remains unknown. We examined PGM2L1 expression in resected human hippocampal tissue, kainic acid (KA) and pilocarpine mouse models, HT22 cells, and primary hippocampal neurons. In the mouse models, we combined untargeted metabolomics and video-EEG with neuron-targeted Pgm2l1 knockdown or overexpression. Mitochondrial membrane potential and apoptosis-associated proteins were assessed in hippocampal tissue and cultured cells. Hippocampal PGM2L1 was reduced in TLE-HS tissue and both mouse models. Neuron-specific Pgm2l1 knockdown shortened the latency to acute seizure onset, exacerbated chronic seizure severity, and increased hippocampal neuronal apoptosis-associated proteins levels. In contrast, neuron-specific Pgm2l1 overexpression reduced seizure severity, and reduced apoptosis-associated proteins. In vitro, KA reduced PGM2L1 expression and glucose-1,6-bisphosphate, while siRNA-mediated knockdown and plasmid-mediated overexpression of Pgm2l1 were associated with reciprocal changes in TMRE signals and apoptosis-associated protein levels. Neuronal PGM2L1 plays a functional role in seizure susceptibility, chronic seizure burden and apoptosis-associated injury. These findings suggest that PGM2L1-dependent metabolism may represent a therapeutic target for modifying epileptogenesis.",
-      "source": "CNS neuroscience & therapeutics",
-      "date": "2026",
-      "language": "eng",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43213256/",
-      "doi": "10.1002/cns.71324",
-      "summary_type": "abstract_excerpt"
-    },
-    {
-      "id": "pubmed-43212564",
-      "section": "sirna",
-      "title": "EFEMP2 mediates pulmonary arterial hypertension via activating the PI3K/Akt pathway.",
-      "summary": "Pulmonary arterial hypertension (PAH) is a severe and progressive pulmonary vascular disorder driven by vascular remodeling, for which current pharmacotherapies remain inadequate. Therefore, the identification of novel therapeutic targets to reverse pulmonary vascular remodeling is urgently needed. Proteomic profiling identified fibulin-like extracellular matrix protein 2 (EFEMP2) as significantly upregulated in the circulation of patients with idiopathic pulmonary arterial hypertension (IPAH), …",
-      "background": "Pulmonary arterial hypertension (PAH) is a severe and progressive pulmonary vascular disorder driven by vascular remodeling, for which current pharmacotherapies remain inadequate. Therefore, the identification of novel therapeutic targets to reverse pulmonary vascular remodeling is urgently needed. Proteomic profiling identified fibulin-like extracellular matrix protein 2 (EFEMP2) as significantly upregulated in the circulation of patients with idiopathic pulmonary arterial hypertension (IPAH), which was further validated by ELISA in an independent cohort. To delineate the cellular landscape of EFEMP2 expression, we re-analyzed a public single-cell RNA sequencing dataset (GSE169471). Pulmonary hypertension (PH) models were established in rats using monocrotaline and in mice using hypoxia, with adeno-associated virus 9 (AAV9)-mediated EFEMP2 knockdown in the mouse model to establish a preventive model. EFEMP2 was silenced in pulmonary artery smooth muscle cells (PASMCs) using small interfering RNA (siRNA), followed by platelet-derived growth factor-BB (PDGF-BB) stimulation. The physical interaction between EFEMP2 and EGFR was examined using co-immunoprecipitation and immunofluorescence colocalization assays. RNA-seq was performed to explore the downstream pathways. EFEMP2 was markedly elevated in patients with IPAH and PH models. Single-cell analysis revealed that EFEMP2 was predominantly enriched and significantly upregulated in the smooth muscle cell cluster of IPAH lungs. In hypoxic mice, EFEMP2 knockdown significantly reduced right ventricular systolic pressure and attenuated vascular remodeling. In vitro, EFEMP2 silencing suppressed PDGF-BB-induced PASMC proliferation and migration, whereas recombinant EFEMP2 protein was sufficient to promote these effects. Mechanistically, EFEMP2 physically interacts with EGFR on the cell membrane and activates the PI3K/Akt signaling pathway, driving PASMC proliferation and migration. EFEMP2 acts as a critical mediator of PAH by interacting with EGFR to activate PI3K/Akt signaling and promote PASMC proliferation and migration, highlighting its potential as a novel therapeutic target for PAH.",
-      "source": "Respiratory research",
-      "date": "2026",
-      "language": "eng",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212564/",
-      "doi": "10.1186/s12931-026-03935-5",
       "summary_type": "abstract_excerpt"
     },
     {
